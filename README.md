@@ -10,7 +10,5 @@ Graphical user interface for [Argos Translate](https://github.com/argosopentech/
 ## Install
 ```
 pip3 install argostranslategui
-
-
 ```
 
