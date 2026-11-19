@@ -424,7 +424,7 @@ class GUIWindow(QMainWindow):
     def about_action_triggered(self):
         about_message_box = QMessageBox()
         about_message_box.setWindowTitle("About")
-        about_message_box.setText(settings.about_text)
+        about_message_box.setText(settings.argos_translate_about_text)
         about_message_box.setIcon(QMessageBox.Information)
         about_message_box.exec_()
 
@@ -524,3 +524,4 @@ class GUIApplication:
 
 def main():
     app = GUIApplication()
+
